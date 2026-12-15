@@ -151,6 +151,7 @@
   document.querySelectorAll('.project-card').forEach((card) => {
     const toggleBtns = card.querySelectorAll('.toggle-btn');
     const panels = card.querySelectorAll('.preview-panel');
+    const viewport = card.querySelector('.browser-viewport');
     const zoomBtn = card.querySelector('.browser-zoom-btn');
 
     toggleBtns.forEach((btn) => {
@@ -168,6 +169,10 @@
           panel.hidden = !show;
           panel.classList.toggle('active', show);
         });
+
+        if (viewport) {
+          viewport.classList.toggle('is-flow-mode', targetView === 'flow');
+        }
 
         if (zoomBtn) {
           zoomBtn.style.visibility = targetView === 'ui' ? 'visible' : 'hidden';
