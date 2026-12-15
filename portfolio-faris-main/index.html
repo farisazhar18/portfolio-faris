@@ -1,0 +1,1425 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muhammad Faris Azhar | Full-Stack Developer &amp; System Analyst</title>
+  <meta name="description"
+    content="Portfolio of Muhammad Faris Azhar, Full-Stack Developer and Information Systems graduate from UNIKOM. Translating complex operational workflows into scalable web applications with Laravel, PHP, JavaScript, and MySQL." />
+  <meta name="keywords"
+    content="Muhammad Faris Azhar, Full-Stack Developer, System Analyst, Portfolio, Laravel, PHP, JavaScript, MySQL, Tailwind CSS, PT KAI, UNIKOM, Bandung" />
+  <meta name="author" content="Muhammad Faris Azhar" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Muhammad Faris Azhar | Full-Stack Developer" />
+  <meta property="og:description"
+    content="Full-Stack Developer & Information Systems graduate translating complex operational workflows into scalable web applications." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://farisazhar18.github.io/portfolio-faris/" />
+  <meta property="og:image" content="https://farisazhar18.github.io/portfolio-faris/img/faris.png" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="img/portfolio.png" />
+
+  <!-- Google Fonts: Plus Jakarta Sans, Inter, Fira Code -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <!-- Subtle Desktop Cursor Ring (Hidden automatically on touch/coarse devices) -->
+  <div class="custom-cursor" aria-hidden="true"></div>
+
+  <!-- Top Scroll Progress Line -->
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Minimal Top Header -->
+  <header class="top-header">
+    <div class="container top-header-inner">
+      <a href="#home" class="brand-logo" aria-label="Faris Azhar Home">
+        Faris<span class="brand-dot">.</span>
+      </a>
+      <a href="https://drive.google.com/drive/folders/1aWmS_XrY6X1OQH6kuudDVyoeka7aTt7I?usp=sharing" target="_blank"
+        rel="noopener noreferrer" class="header-cv-link">
+        <span>Download CV</span>
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+          <polyline points="7 10 12 15 17 10" />
+          <line x1="12" y1="15" x2="12" y2="3" />
+        </svg>
+      </a>
+    </div>
+  </header>
+
+  <!-- Floating Glassmorphic Bottom Dock Navigation -->
+  <nav class="floating-dock" aria-label="Primary Navigation">
+    <div class="dock-inner">
+      <div class="dock-indicator" aria-hidden="true"></div>
+      <a href="#home" class="dock-item active" data-section="home">
+        <svg class="dock-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M3 10.5 12 3l9 7.5" />
+          <path d="M5 9.5V20a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9.5" />
+        </svg>
+        <span class="dock-label">Home</span>
+      </a>
+      <a href="#projects" class="dock-item" data-section="projects">
+        <svg class="dock-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="3" y="4" width="18" height="14" rx="2" />
+          <line x1="8" y1="21" x2="16" y2="21" />
+          <line x1="12" y1="18" x2="12" y2="21" />
+        </svg>
+        <span class="dock-label">Projects</span>
+      </a>
+      <a href="#experience" class="dock-item" data-section="experience">
+        <svg class="dock-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="2" y="7" width="20" height="14" rx="2" />
+          <path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2" />
+        </svg>
+        <span class="dock-label">Experience</span>
+      </a>
+      <a href="#skills" class="dock-item" data-section="skills">
+        <svg class="dock-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="16 18 22 12 16 6" />
+          <polyline points="8 6 2 12 8 18" />
+        </svg>
+        <span class="dock-label">Skills</span>
+      </a>
+      <a href="#credentials" class="dock-item" data-section="credentials">
+        <svg class="dock-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="8" r="6" />
+          <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11" />
+        </svg>
+        <span class="dock-label">Credentials</span>
+      </a>
+      <a href="#contact" class="dock-item" data-section="contact">
+        <svg class="dock-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4 6h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2Z" />
+          <polyline points="22 8 12 13.5 2 8" />
+        </svg>
+        <span class="dock-label">Contact</span>
+      </a>
+    </div>
+  </nav>
+
+  <main>
+    <!-- ================================================================
+           Asymmetric Split Hero Section
+           ================================================================ -->
+    <section id="home" class="hero-section">
+      <div class="container hero-grid">
+        <!-- Left Column (60%) -->
+        <div class="hero-copy reveal">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Available for Full-Stack &amp; System Analyst Roles</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I'm <span class="hero-accent">Faris Azhar.</span>
+          </h1>
+
+          <p class="hero-description">
+            Full-Stack Developer &amp; Information Systems graduate from
+            <strong>Universitas Komputer Indonesia (UNIKOM)</strong>. I translate
+            complex operational workflows into scalable web applications using
+            <strong>Laravel, PHP, JavaScript, and MySQL</strong>.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore Projects</span>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </a>
+            <a href="https://drive.google.com/drive/folders/1aWmS_XrY6X1OQH6kuudDVyoeka7aTt7I?usp=sharing"
+              target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              <span>View CV</span>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                <polyline points="15 3 21 3 21 9" />
+                <line x1="10" y1="14" x2="21" y2="3" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Column (40%) -->
+        <div class="hero-visual reveal">
+          <div class="portrait-wrapper">
+            <figure class="portrait-card">
+              <img src="img/faris.png" alt="Portrait of Muhammad Faris Azhar, Full-Stack Developer" loading="eager" />
+            </figure>
+
+            <!-- Floating Badge 1: Location & Live WIB Clock -->
+            <div class="glass-badge badge-top-left" aria-label="Location and current Bandung time">
+              <span class="badge-icon-wrap" aria-hidden="true">
+                <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+              </span>
+              <div class="badge-text">
+                <span class="badge-eyebrow">Bandung, ID</span>
+                <time id="wib-clock" class="badge-mono">--:--:-- WIB</time>
+              </div>
+            </div>
+
+            <!-- Floating Badge 2: Core Focus -->
+            <div class="glass-badge badge-bottom-right">
+              <span class="badge-dot-caramel" aria-hidden="true"></span>
+              <div class="badge-text">
+                <span class="badge-eyebrow">Core Focus</span>
+                <span class="badge-value">System Design · Full-Stack Web</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+           Selected Projects Section
+           ================================================================ -->
+    <section id="projects" class="section-block">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">01 / Selected Work</span>
+          <h2 class="section-title">Engineered for Operational Clarity</h2>
+          <p class="section-subtitle">
+            Production web applications designed around real-world workflows,
+            role boundaries, and reliable data pipelines.
+          </p>
+        </div>
+
+        <!-- Active Tech Stack Filter Indicator Banner -->
+        <div id="project-filter-banner" class="filter-banner" role="status" aria-live="polite" hidden>
+          <div class="filter-banner-info">
+            <span class="filter-pulse" aria-hidden="true"></span>
+            <span>
+              Filtering projects by <strong id="filter-skill-name">Laravel</strong>
+              (<span id="filter-match-count">1</span> matching)
+            </span>
+          </div>
+          <button type="button" id="reset-filter-btn" class="btn-reset-filter">
+            Reset Filter
+            <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="18" y1="6" x2="6" y2="18" />
+              <line x1="6" y1="6" x2="18" y2="18" />
+            </svg>
+          </button>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: Web-Based POS & Raw Material Management System -->
+          <article class="project-card reveal" data-project-id="pos"
+            data-tech="Laravel,PHP,JavaScript,HTML5,CSS3,Tailwind CSS,MySQL,REST API,JSON,Git / GitHub,UML &amp; DFD Modeling">
+            <div class="project-top-bar">
+              <div class="project-meta">
+                <span class="mono-date">Apr 2026 – Jul 2026 · Thesis Project</span>
+              </div>
+
+              <!-- Segmented Switch: UI Preview vs System Flow -->
+              <div class="view-toggle" role="tablist" aria-label="POS Project View Mode">
+                <button type="button" class="toggle-btn active" data-view="ui" role="tab" aria-selected="true">
+                  UI Preview
+                </button>
+                <button type="button" class="toggle-btn" data-view="flow" role="tab" aria-selected="false">
+                  System Flow
+                </button>
+              </div>
+            </div>
+
+            <!-- Browser Window Mockup Frame -->
+            <div class="browser-frame">
+              <div class="browser-chrome">
+                <div class="window-dots" aria-hidden="true">
+                  <span></span><span></span><span></span>
+                </div>
+                <div class="browser-url">
+                  <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    aria-hidden="true">
+                    <rect x="3" y="11" width="18" height="11" rx="2" />
+                    <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                  </svg>
+                  <span>pos.teco-inventory.app</span>
+                </div>
+                <button type="button" class="browser-zoom-btn" data-lightbox-trigger="pos"
+                  aria-label="Open POS screenshot in Lightbox" title="Expand screenshot">
+                  <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="15 3 21 3 21 9" />
+                    <polyline points="9 21 3 21 3 15" />
+                    <line x1="21" y1="3" x2="14" y2="10" />
+                    <line x1="3" y1="21" x2="10" y2="14" />
+                  </svg>
+                </button>
+              </div>
+
+              <div class="browser-viewport">
+                <!-- View 1: Click-Controlled Carousel -->
+                <div class="preview-panel active" data-panel="ui">
+                  <div class="carousel" data-carousel="pos">
+                    <div class="carousel-track">
+                      <figure class="carousel-slide active">
+                        <img src="img/pos1.png" alt="Web-Based POS checkout and order queue screen"
+                          data-caption="POS Cashier Terminal &amp; Beverage Order Queue" />
+                      </figure>
+                      <figure class="carousel-slide">
+                        <img src="img/pos2.png" alt="Raw material stock tracking and recipe BOM dashboard"
+                          data-caption="Raw Material Inventory &amp; Recipe BOM Deduction" />
+                      </figure>
+                      <figure class="carousel-slide">
+                        <img src="img/pos3.png" alt="Logistics RBAC overview and operational reporting"
+                          data-caption="Logistics RBAC Dashboard &amp; Operational Reports" />
+                      </figure>
+                    </div>
+
+                    <button type="button" class="carousel-btn prev" aria-label="Previous screenshot">
+                      <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <polyline points="15 18 9 12 15 6" />
+                      </svg>
+                    </button>
+                    <button type="button" class="carousel-btn next" aria-label="Next screenshot">
+                      <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <polyline points="9 18 15 12 9 6" />
+                      </svg>
+                    </button>
+
+                    <div class="carousel-footer">
+                      <div class="carousel-dots" role="tablist" aria-label="Slide indicators">
+                        <button type="button" class="dot active" data-slide="0" aria-label="Slide 1"></button>
+                        <button type="button" class="dot" data-slide="1" aria-label="Slide 2"></button>
+                        <button type="button" class="dot" data-slide="2" aria-label="Slide 3"></button>
+                      </div>
+                      <span class="carousel-counter">1 / 3</span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- View 2: Custom HTML/SVG System Flow Architecture -->
+                <div class="preview-panel flow-panel" data-panel="flow" hidden>
+                  <div class="flow-diagram">
+                    <div class="flow-header">
+                      <span class="flow-tag">Architecture · Event-Driven Stock Deduction</span>
+                      <span class="flow-db">MySQL InnoDB Transaction</span>
+                    </div>
+                    <div class="flow-nodes">
+                      <div class="flow-node">
+                        <span class="flow-step">01</span>
+                        <h4>Order Input</h4>
+                        <p>Barista submits POS checkout payload</p>
+                      </div>
+                      <svg class="flow-arrow" viewBox="0 0 28 16" fill="none" aria-hidden="true">
+                        <path d="M2 8h22m0 0-5-5m5 5-5 5" stroke="currentColor" stroke-width="1.8"
+                          stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
+                      <div class="flow-node">
+                        <span class="flow-step">02</span>
+                        <h4>Recipe BOM Lookup</h4>
+                        <p>Resolves gram/ml ingredients per SKU</p>
+                      </div>
+                      <svg class="flow-arrow" viewBox="0 0 28 16" fill="none" aria-hidden="true">
+                        <path d="M2 8h22m0 0-5-5m5 5-5 5" stroke="currentColor" stroke-width="1.8"
+                          stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
+                      <div class="flow-node highlight-node">
+                        <span class="flow-step">03</span>
+                        <h4>Auto Stock Deduction</h4>
+                        <p>Atomic batch &amp; stock ledger update</p>
+                      </div>
+                      <svg class="flow-arrow" viewBox="0 0 28 16" fill="none" aria-hidden="true">
+                        <path d="M2 8h22m0 0-5-5m5 5-5 5" stroke="currentColor" stroke-width="1.8"
+                          stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
+                      <div class="flow-node">
+                        <span class="flow-step">04</span>
+                        <h4>Barista / Logistics RBAC</h4>
+                        <p>Role-scoped KPI &amp; restock alerts</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <h3 class="project-title">Web-Based POS &amp; Raw Material Management System</h3>
+              <p class="project-summary">
+                Full-stack Point of Sale and Bill-of-Materials inventory platform
+                built for coffee shop operations. Isolates Barista and Logistics
+                workflows via RBAC while automatically deducting recipe-level raw
+                ingredients upon every completed sale.
+              </p>
+
+              <div class="tag-list">
+                <span class="tech-tag">Laravel</span>
+                <span class="tech-tag">MySQL</span>
+                <span class="tech-tag">JavaScript</span>
+                <span class="tech-tag">Tailwind CSS</span>
+                <span class="tech-tag">RBAC</span>
+              </div>
+
+              <div class="project-actions">
+                <button type="button" class="btn btn-primary btn-sm" data-case-study="pos">
+                  <span>Read Case Study</span>
+                  <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="5" y1="12" x2="19" y2="12" />
+                    <polyline points="12 5 19 12 12 19" />
+                  </svg>
+                </button>
+                <a href="https://github.com/farisazhar18/skripsi-teco" target="_blank" rel="noopener noreferrer"
+                  class="btn btn-outline btn-sm">
+                  <svg class="icon-xs" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path
+                      d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
+                  </svg>
+                  <span>GitHub</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: CILOK.id — Civic Infrastructure Web GIS Platform -->
+          <article class="project-card reveal" data-project-id="gis"
+            data-tech="Laravel,PHP,JavaScript,HTML5,CSS3,MySQL,REST API,JSON,Bootstrap 5,Leaflet.js,Chart.js,Git / GitHub,UML &amp; DFD Modeling">
+            <div class="project-top-bar">
+              <div class="project-meta">
+                <span class="mono-date">Mar 2026 - Aug 2026 · Civic Web GIS Application</span>
+              </div>
+
+              <!-- Segmented Switch: UI Preview vs System Flow -->
+              <div class="view-toggle" role="tablist" aria-label="CILOK.id Project View Mode">
+                <button type="button" class="toggle-btn active" data-view="ui" role="tab" aria-selected="true">
+                  UI Preview
+                </button>
+                <button type="button" class="toggle-btn" data-view="flow" role="tab" aria-selected="false">
+                  System Flow
+                </button>
+              </div>
+            </div>
+
+            <!-- Browser Window Mockup Frame -->
+            <div class="browser-frame">
+              <div class="browser-chrome">
+                <div class="window-dots" aria-hidden="true">
+                  <span></span><span></span><span></span>
+                </div>
+                <div class="browser-url">
+                  <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    aria-hidden="true">
+                    <rect x="3" y="11" width="18" height="11" rx="2" />
+                    <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                  </svg>
+                  <span>cilok.id/bandung-gis</span>
+                </div>
+                <button type="button" class="browser-zoom-btn" data-lightbox-trigger="gis"
+                  aria-label="Open CILOK.id screenshot in Lightbox" title="Expand screenshot">
+                  <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="15 3 21 3 21 9" />
+                    <polyline points="9 21 3 21 3 15" />
+                    <line x1="21" y1="3" x2="14" y2="10" />
+                    <line x1="3" y1="21" x2="10" y2="14" />
+                  </svg>
+                </button>
+              </div>
+
+              <div class="browser-viewport">
+                <!-- View 1: Click-Controlled Carousel with Clean Fallback Placeholders -->
+                <div class="preview-panel active" data-panel="ui">
+                  <div class="carousel" data-carousel="gis">
+                    <div class="carousel-track">
+                      <figure class="carousel-slide active">
+                        <img src="img/gis1.png"
+                          alt="CILOK.id interactive Leaflet.js map with marker clustering and heatmap"
+                          data-caption="Interactive Bandung Web GIS Map — MarkerCluster &amp; Spatial Heatmap" />
+                        <div class="slide-placeholder" aria-hidden="true">
+                          <div class="placeholder-map-grid"></div>
+                          <div class="placeholder-badge">
+                            <span class="placeholder-dot"></span>
+                            <span>UI Preview Placeholder · img/gis1.png</span>
+                          </div>
+                          <div class="placeholder-pins">
+                            <span class="pin-cluster">14</span>
+                            <span class="pin-heat"></span>
+                            <span class="pin-single"></span>
+                          </div>
+                          <p class="placeholder-title">Interactive Leaflet.js Spatial Map &amp; Heatmap</p>
+                          <p class="placeholder-sub">Drop <code>img/gis1.png</code> into <code>img/</code> to display
+                            live capture</p>
+                        </div>
+                      </figure>
+                      <figure class="carousel-slide">
+                        <img src="img/gis2.png"
+                          alt="CILOK.id admin verification panel with Chart.js analytics and ReportHistory"
+                          data-caption="Admin Verification Console — Chart.js Analytics &amp; Status Audit Trail" />
+                        <div class="slide-placeholder" aria-hidden="true">
+                          <div class="placeholder-map-grid"></div>
+                          <div class="placeholder-badge">
+                            <span class="placeholder-dot"></span>
+                            <span>UI Preview Placeholder · img/gis2.png</span>
+                          </div>
+                          <div class="placeholder-bars">
+                            <span></span><span></span><span></span><span></span>
+                          </div>
+                          <p class="placeholder-title">Admin Verification Panel &amp; Chart.js Analytics</p>
+                          <p class="placeholder-sub">Drop <code>img/gis2.png</code> into <code>img/</code> to display
+                            live capture</p>
+                        </div>
+                      </figure>
+                      <figure class="carousel-slide">
+                        <img src="img/gis3.png"
+                          alt="CILOK.id citizen infrastructure reporting form with geolocation and photo upload"
+                          data-caption="Citizen Infrastructure Report Form &amp; Geolocation Verification" />
+                        <div class="slide-placeholder" aria-hidden="true">
+                          <div class="placeholder-map-grid"></div>
+                          <div class="placeholder-badge">
+                            <span class="placeholder-dot"></span>
+                            <span>UI Preview Placeholder · img/gis3.png</span>
+                          </div>
+                          <div class="placeholder-pins">
+                            <span class="pin-single"></span>
+                            <span class="pin-cluster">03</span>
+                          </div>
+                          <p class="placeholder-title">Citizen Report Intake &amp; Status Audit Trail</p>
+                          <p class="placeholder-sub">Drop <code>img/gis3.png</code> into <code>img/</code> to display
+                            live capture</p>
+                        </div>
+                      </figure>
+                    </div>
+
+                    <button type="button" class="carousel-btn prev" aria-label="Previous screenshot">
+                      <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <polyline points="15 18 9 12 15 6" />
+                      </svg>
+                    </button>
+                    <button type="button" class="carousel-btn next" aria-label="Next screenshot">
+                      <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <polyline points="9 18 15 12 9 6" />
+                      </svg>
+                    </button>
+
+                    <div class="carousel-footer">
+                      <div class="carousel-dots" role="tablist" aria-label="Slide indicators">
+                        <button type="button" class="dot active" data-slide="0" aria-label="Slide 1"></button>
+                        <button type="button" class="dot" data-slide="1" aria-label="Slide 2"></button>
+                        <button type="button" class="dot" data-slide="2" aria-label="Slide 3"></button>
+                      </div>
+                      <span class="carousel-counter">1 / 3</span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- View 2: Custom HTML/SVG 5-Step System Flow Architecture -->
+                <div class="preview-panel flow-panel" data-panel="flow" hidden>
+                  <div class="flow-diagram">
+                    <div class="flow-header">
+                      <span class="flow-tag">Architecture · Service Layer + Spatial GIS</span>
+                      <span class="flow-db">Laravel Services · MySQL</span>
+                    </div>
+                    <div class="flow-nodes-5">
+                      <div class="flow-node">
+                        <span class="flow-step">01</span>
+                        <h4>Citizen Report</h4>
+                        <p>Photo + GPS coordinates</p>
+                      </div>
+                      <svg class="flow-arrow" viewBox="0 0 28 16" fill="none" aria-hidden="true">
+                        <path d="M2 8h22m0 0-5-5m5 5-5 5" stroke="currentColor" stroke-width="1.8"
+                          stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
+                      <div class="flow-node highlight-node">
+                        <span class="flow-step">02</span>
+                        <h4>ReportService</h4>
+                        <p>Payload &amp; geo validation</p>
+                      </div>
+                      <svg class="flow-arrow" viewBox="0 0 28 16" fill="none" aria-hidden="true">
+                        <path d="M2 8h22m0 0-5-5m5 5-5 5" stroke="currentColor" stroke-width="1.8"
+                          stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
+                      <div class="flow-node">
+                        <span class="flow-step">03</span>
+                        <h4>Spatial DB (MySQL)</h4>
+                        <p>Indexed lat/lng &amp; media</p>
+                      </div>
+                      <div class="flow-node">
+                        <span class="flow-step">04</span>
+                        <h4>Leaflet Cluster &amp; Heatmap</h4>
+                        <p>MarkerCluster &amp; Leaflet.heat</p>
+                      </div>
+                      <svg class="flow-arrow" viewBox="0 0 28 16" fill="none" aria-hidden="true">
+                        <path d="M2 8h22m0 0-5-5m5 5-5 5" stroke="currentColor" stroke-width="1.8"
+                          stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
+                      <div class="flow-node highlight-node">
+                        <span class="flow-step">05</span>
+                        <h4>Admin Status Lifecycle</h4>
+                        <p>DashboardService &amp; ReportHistory</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <h3 class="project-title">CILOK.id — Civic Infrastructure Web GIS Platform</h3>
+              <p class="project-summary">
+                Civic Web GIS platform enabling Bandung residents to report
+                damaged public infrastructure with GPS coordinates and photos.
+                Combines Leaflet marker clustering, density heatmaps, and a
+                Laravel Service Layer admin dashboard.
+              </p>
+
+              <div class="tag-list">
+                <span class="tech-tag">Laravel</span>
+                <span class="tech-tag">MySQL</span>
+                <span class="tech-tag">Leaflet.js</span>
+                <span class="tech-tag">Chart.js</span>
+                <span class="tech-tag">REST API</span>
+                <span class="tech-tag">Bootstrap 5</span>
+              </div>
+
+              <div class="project-actions">
+                <button type="button" class="btn btn-primary btn-sm" data-case-study="gis">
+                  <span>Read Case Study</span>
+                  <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="5" y1="12" x2="19" y2="12" />
+                    <polyline points="12 5 19 12 12 19" />
+                  </svg>
+                </button>
+                <a href="https://github.com/farisazhar18/cilok-id-webgis" target="_blank" rel="noopener noreferrer"
+                  class="btn btn-outline btn-sm">
+                  <svg class="icon-xs" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path
+                      d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
+                  </svg>
+                  <span>GitHub</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: Locomotive Radio Trouble Report System -->
+          <article class="project-card reveal" data-project-id="radio"
+            data-tech="JavaScript,HTML5,CSS3,JSON,Google Apps Script,Google Sheets,Git / GitHub,UML &amp; DFD Modeling">
+            <div class="project-top-bar">
+              <div class="project-meta">
+                <span class="mono-date">Aug 2025 – Oct 2025 · PT Kereta Api Indonesia (Persero)</span>
+              </div>
+
+              <!-- Segmented Switch: UI Preview vs System Flow -->
+              <div class="view-toggle" role="tablist" aria-label="Radio System View Mode">
+                <button type="button" class="toggle-btn active" data-view="ui" role="tab" aria-selected="true">
+                  UI Preview
+                </button>
+                <button type="button" class="toggle-btn" data-view="flow" role="tab" aria-selected="false">
+                  System Flow
+                </button>
+              </div>
+            </div>
+
+            <!-- Browser Window Mockup Frame -->
+            <div class="browser-frame">
+              <div class="browser-chrome">
+                <div class="window-dots" aria-hidden="true">
+                  <span></span><span></span><span></span>
+                </div>
+                <div class="browser-url">
+                  <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    aria-hidden="true">
+                    <rect x="3" y="11" width="18" height="11" rx="2" />
+                    <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                  </svg>
+                  <span>sintel-kai.apps.script/radio-log</span>
+                </div>
+                <button type="button" class="browser-zoom-btn" data-lightbox-trigger="radio"
+                  aria-label="Open Radio system screenshot in Lightbox" title="Expand screenshot">
+                  <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="15 3 21 3 21 9" />
+                    <polyline points="9 21 3 21 3 15" />
+                    <line x1="21" y1="3" x2="14" y2="10" />
+                    <line x1="3" y1="21" x2="10" y2="14" />
+                  </svg>
+                </button>
+              </div>
+
+              <div class="browser-viewport">
+                <!-- View 1: Click-Controlled Carousel -->
+                <div class="preview-panel active" data-panel="ui">
+                  <div class="carousel" data-carousel="radio">
+                    <div class="carousel-track">
+                      <figure class="carousel-slide active">
+                        <img src="img/radio1.png" alt="Locomotive Radio Trouble Report intake form interface"
+                          data-caption="Technician Radio Trouble Intake &amp; Ticket Submission" />
+                      </figure>
+                      <figure class="carousel-slide">
+                        <img src="img/radio2.png" alt="Unit Sintel maintenance tracking dashboard"
+                          data-caption="Sintel Unit Real-Time Dispatch &amp; Repair Status Log" />
+                      </figure>
+                      <figure class="carousel-slide">
+                        <img src="img/radio3.png" alt="Cloud operational reporting and filter view"
+                          data-caption="Automated Operational Summary &amp; Cloud Sheet Sync" />
+                      </figure>
+                    </div>
+
+                    <button type="button" class="carousel-btn prev" aria-label="Previous screenshot">
+                      <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <polyline points="15 18 9 12 15 6" />
+                      </svg>
+                    </button>
+                    <button type="button" class="carousel-btn next" aria-label="Next screenshot">
+                      <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <polyline points="9 18 15 12 9 6" />
+                      </svg>
+                    </button>
+
+                    <div class="carousel-footer">
+                      <div class="carousel-dots" role="tablist" aria-label="Slide indicators">
+                        <button type="button" class="dot active" data-slide="0" aria-label="Slide 1"></button>
+                        <button type="button" class="dot" data-slide="1" aria-label="Slide 2"></button>
+                        <button type="button" class="dot" data-slide="2" aria-label="Slide 3"></button>
+                      </div>
+                      <span class="carousel-counter">1 / 3</span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- View 2: Custom HTML/SVG System Flow Architecture -->
+                <div class="preview-panel flow-panel" data-panel="flow" hidden>
+                  <div class="flow-diagram">
+                    <div class="flow-header">
+                      <span class="flow-tag">Architecture · Zero-Maintenance Cloud Pipeline</span>
+                      <span class="flow-db">Google Workspace Runtime</span>
+                    </div>
+                    <div class="flow-nodes">
+                      <div class="flow-node">
+                        <span class="flow-step">01</span>
+                        <h4>Technician Report Form</h4>
+                        <p>Locomotive ID, frequency &amp; fault input</p>
+                      </div>
+                      <svg class="flow-arrow" viewBox="0 0 28 16" fill="none" aria-hidden="true">
+                        <path d="M2 8h22m0 0-5-5m5 5-5 5" stroke="currentColor" stroke-width="1.8"
+                          stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
+                      <div class="flow-node">
+                        <span class="flow-step">02</span>
+                        <h4>Apps Script Validation</h4>
+                        <p>Schema sanitization &amp; ticket ID gen</p>
+                      </div>
+                      <svg class="flow-arrow" viewBox="0 0 28 16" fill="none" aria-hidden="true">
+                        <path d="M2 8h22m0 0-5-5m5 5-5 5" stroke="currentColor" stroke-width="1.8"
+                          stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
+                      <div class="flow-node highlight-node">
+                        <span class="flow-step">03</span>
+                        <h4>Real-time Sheets DB</h4>
+                        <p>Append-only structured cloud records</p>
+                      </div>
+                      <svg class="flow-arrow" viewBox="0 0 28 16" fill="none" aria-hidden="true">
+                        <path d="M2 8h22m0 0-5-5m5 5-5 5" stroke="currentColor" stroke-width="1.8"
+                          stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
+                      <div class="flow-node">
+                        <span class="flow-step">04</span>
+                        <h4>Sintel Unit Dispatch Log</h4>
+                        <p>Live status tracking &amp; audit export</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <h3 class="project-title">Locomotive Radio Trouble Report System</h3>
+              <p class="project-summary">
+                Internal enterprise web application built for PT Kereta Api
+                Indonesia (Persero) Unit Sintel to replace paper-based locomotive
+                radio trouble logs with instant cloud validation, ticket dispatch,
+                and maintenance reporting.
+              </p>
+
+              <div class="tag-list">
+                <span class="tech-tag">JavaScript</span>
+                <span class="tech-tag">Google Apps Script</span>
+                <span class="tech-tag">Google Sheets</span>
+                <span class="tech-tag">HTML5/CSS3</span>
+              </div>
+
+              <div class="project-actions">
+                <button type="button" class="btn btn-primary btn-sm" data-case-study="radio">
+                  <span>Read Case Study</span>
+                  <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="5" y1="12" x2="19" y2="12" />
+                    <polyline points="12 5 19 12 12 19" />
+                  </svg>
+                </button>
+                <a href="https://github.com/farisazhar18/sistem-trouble-radio" target="_blank" rel="noopener noreferrer"
+                  class="btn btn-outline btn-sm">
+                  <svg class="icon-xs" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path
+                      d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
+                  </svg>
+                  <span>GitHub</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+           Work Experience Section
+           ================================================================ -->
+    <section id="experience" class="section-block section-tinted">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">02 / Experience</span>
+          <h2 class="section-title">Operational &amp; Enterprise Grounding</h2>
+          <p class="section-subtitle">
+            Hands-on software delivery inside Indonesia's national railway
+            operator alongside real-world retail inventory workflows.
+          </p>
+        </div>
+
+        <div class="timeline-list">
+          <!-- Featured Experience: PT KAI -->
+          <article class="timeline-card featured-exp reveal">
+            <div class="timeline-marker" aria-hidden="true">
+              <span class="marker-dot"></span>
+            </div>
+            <div class="timeline-card-inner">
+              <div class="exp-header">
+                <div>
+                  <span class="mono-date">Aug 2025 – Oct 2025</span>
+                  <h3 class="exp-role">Web Developer Intern — Unit Sintel</h3>
+                  <p class="exp-org">
+                    PT Kereta Api Indonesia (Persero) · Bandung, Indonesia
+                  </p>
+                </div>
+                <div class="exp-badges">
+                  <span class="accent-badge">Enterprise Web App</span>
+                  <span class="neutral-badge">Internship</span>
+                </div>
+              </div>
+
+              <ul class="exp-highlights">
+                <li>
+                  Built the internal <strong>locomotive radio trouble reporting web application</strong>
+                  using HTML5, CSS3, JavaScript, Google Apps Script, and Google Sheets.
+                </li>
+                <li>
+                  Digitized legacy paper maintenance workflows into structured
+                  cloud records, cutting manual lookup friction across the Sintel Unit.
+                </li>
+                <li>
+                  Translated field technician requirements into a zero-maintenance
+                  cloud tracking system with instant dispatch logging and reporting.
+                </li>
+              </ul>
+
+              <div class="tag-list">
+                <span class="tech-tag">JavaScript</span>
+                <span class="tech-tag">Google Apps Script</span>
+                <span class="tech-tag">Google Sheets</span>
+                <span class="tech-tag">HTML5 / CSS3</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Supporting Domain Experience: Terminal Coffee -->
+          <article class="timeline-card reveal">
+            <div class="timeline-marker" aria-hidden="true">
+              <span class="marker-dot muted"></span>
+            </div>
+            <div class="timeline-card-inner">
+              <div class="exp-header">
+                <div>
+                  <span class="mono-date">May 2024 – Present</span>
+                  <h3 class="exp-role">Part-Time Barista</h3>
+                  <p class="exp-org">Terminal Coffee · Bandung, Indonesia</p>
+                </div>
+                <div class="exp-badges">
+                  <span class="neutral-badge">Operations &amp; Inventory</span>
+                </div>
+              </div>
+
+              <ul class="exp-highlights">
+                <li>
+                  Managed daily POS transactions, beverage preparation, and
+                  high-precision raw material tracking in a fast-paced retail workflow.
+                </li>
+                <li>
+                  Gained firsthand domain insight into recipe-based stock deduction
+                  and supply chain bottlenecks—directly inspiring my Thesis POS architecture.
+                </li>
+              </ul>
+
+              <div class="tag-list">
+                <span class="tech-tag">POS Workflows</span>
+                <span class="tech-tag">Inventory Control</span>
+                <span class="tech-tag">Operations</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+           Skills & Competencies Section
+           ================================================================ -->
+    <section id="skills" class="section-block">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">03 / Skills</span>
+          <h2 class="section-title">Skills &amp; Competencies</h2>
+          <p class="section-subtitle">
+            Technical stack, system modeling tools, and core professional strengths.
+          </p>
+        </div>
+
+        <!-- Sub-section A: Technical Stack (Interactive Grid) -->
+        <div class="skills-subsection">
+          <div class="subsection-head reveal">
+            <h3 class="subsection-title">Technical Stack</h3>
+            <p class="subsection-note">Click any skill pill to highlight matching projects above.</p>
+          </div>
+
+          <div class="bento-filter-bar reveal" aria-live="polite">
+            <span class="bento-filter-label">
+              <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3" />
+              </svg>
+              <span id="bento-filter-text">Interactive Stack Filter: Select a skill pill to filter projects</span>
+            </span>
+            <div class="bento-filter-actions" id="bento-filter-actions" hidden>
+              <a href="#projects" class="btn-inline-link">Jump to Projects &uarr;</a>
+              <button type="button" id="bento-reset-btn" class="btn-reset-filter">Reset Filter</button>
+            </div>
+          </div>
+
+          <div class="tech-categories-grid">
+            <!-- Category 1: Backend & Frontend -->
+            <article class="bento-card reveal">
+              <div class="bento-card-head">
+                <span class="bento-icon" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="16 18 22 12 16 6" />
+                    <polyline points="8 6 2 12 8 18" />
+                  </svg>
+                </span>
+                <span class="mono-badge">01 / Stack</span>
+              </div>
+              <h3>Backend &amp; Frontend</h3>
+              <p>Server-side MVC architectures, responsive interfaces, and utility-first styling.</p>
+              <div class="skill-filter-group" role="group" aria-label="Backend and Frontend skills">
+                <button type="button" class="skill-pill" data-skill="Laravel" aria-pressed="false">Laravel</button>
+                <button type="button" class="skill-pill" data-skill="PHP" aria-pressed="false">PHP</button>
+                <button type="button" class="skill-pill" data-skill="JavaScript"
+                  aria-pressed="false">JavaScript</button>
+                <button type="button" class="skill-pill" data-skill="HTML5" aria-pressed="false">HTML5</button>
+                <button type="button" class="skill-pill" data-skill="CSS3" aria-pressed="false">CSS3</button>
+                <button type="button" class="skill-pill" data-skill="Tailwind CSS" aria-pressed="false">Tailwind
+                  CSS</button>
+              </div>
+            </article>
+
+            <!-- Category 2: Database & Integration -->
+            <article class="bento-card reveal">
+              <div class="bento-card-head">
+                <span class="bento-icon moss-tint" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <ellipse cx="12" cy="5" rx="9" ry="3" />
+                    <path d="M3 5v14c0 1.66 4.03 3 9 3s9-1.34 9-3V5" />
+                    <path d="M3 12c0 1.66 4.03 3 9 3s9-1.34 9-3" />
+                  </svg>
+                </span>
+                <span class="mono-badge">02 / Data</span>
+              </div>
+              <h3>Database &amp; Integration</h3>
+              <p>Normalized relational schemas, atomic transactions, and API data exchange.</p>
+              <div class="skill-filter-group" role="group" aria-label="Database and Integration skills">
+                <button type="button" class="skill-pill" data-skill="MySQL" aria-pressed="false">MySQL</button>
+                <button type="button" class="skill-pill" data-skill="REST API" aria-pressed="false">REST API</button>
+                <button type="button" class="skill-pill" data-skill="JSON" aria-pressed="false">JSON</button>
+              </div>
+            </article>
+
+            <!-- Category 3: Tools & System Modeling -->
+            <article class="bento-card reveal">
+              <div class="bento-card-head">
+                <span class="bento-icon caramel-tint" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="3" width="7" height="7" rx="1.5" />
+                    <rect x="14" y="14" width="7" height="7" rx="1.5" />
+                    <path d="M10 6.5h4a2 2 0 0 1 2 2v5.5" />
+                    <path d="M14 17.5h-4a2 2 0 0 1-2-2V10" />
+                  </svg>
+                </span>
+                <span class="mono-badge">03 / Workflow</span>
+              </div>
+              <h3>Tools &amp; System Modeling</h3>
+              <p>Cloud scripting, version control, and structured system blueprint design.</p>
+              <div class="skill-filter-group" role="group" aria-label="Tools and System Modeling skills">
+                <button type="button" class="skill-pill" data-skill="Google Apps Script" aria-pressed="false">Google
+                  Apps Script</button>
+                <button type="button" class="skill-pill" data-skill="Google Sheets" aria-pressed="false">Google
+                  Sheets</button>
+                <button type="button" class="skill-pill" data-skill="Git / GitHub" aria-pressed="false">Git /
+                  GitHub</button>
+                <button type="button" class="skill-pill" data-skill="UML &amp; DFD Modeling" aria-pressed="false">UML
+                  &amp; DFD Modeling</button>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Sub-section B: Soft Skills & Professional Mindset (4 Equal Cards) -->
+        <div class="skills-subsection soft-skills-block">
+          <div class="subsection-head reveal">
+            <h3 class="subsection-title">Soft Skills &amp; Professional Mindset</h3>
+            <p class="subsection-note">Core analytical and collaborative strengths across field and engineering
+              environments.</p>
+          </div>
+
+          <div class="soft-skills-grid">
+            <article class="soft-skill-card reveal">
+              <span class="bento-icon moss-tint" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 3v18h18" />
+                  <rect x="7" y="10" width="3" height="7" rx="1" />
+                  <rect x="12" y="6" width="3" height="11" rx="1" />
+                  <rect x="17" y="13" width="3" height="4" rx="1" />
+                </svg>
+              </span>
+              <h4>Business Process &amp; System Analysis</h4>
+              <p>
+                Translating field operational bottlenecks into structured digital
+                workflows and scalable database architectures.
+              </p>
+            </article>
+
+            <article class="soft-skill-card reveal">
+              <span class="bento-icon moss-tint" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+                </svg>
+              </span>
+              <h4>Stakeholder Communication</h4>
+              <p>
+                Collaborating effectively with non-technical operational teams,
+                supervisors, and end-users to gather clear requirements.
+              </p>
+            </article>
+
+            <article class="soft-skill-card reveal">
+              <span class="bento-icon moss-tint" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="9" />
+                  <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3" />
+                  <line x1="12" y1="17" x2="12.01" y2="17" />
+                </svg>
+              </span>
+              <h4>Structured Problem Solving</h4>
+              <p>
+                Debugging complex application logic systematically and adapting
+                rapidly under technical or infrastructure constraints.
+              </p>
+            </article>
+
+            <article class="soft-skill-card reveal">
+              <span class="bento-icon moss-tint" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                  <circle cx="9" cy="7" r="4" />
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                </svg>
+              </span>
+              <h4>Teamwork &amp; Leadership</h4>
+              <p>
+                Experienced in cross-functional coordination and event execution
+                through university organizations and community initiatives.
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+           Certifications & Research Section (Standalone)
+           ================================================================ -->
+    <section id="credentials" class="section-block section-tinted">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">04 / Credentials</span>
+          <h2 class="section-title">Certifications &amp; Research</h2>
+          <p class="section-subtitle">
+            Validated industry credentials and academic publication.
+          </p>
+        </div>
+
+        <div class="credentials-grid">
+          <!-- Card 1: BNSP -->
+          <article class="bento-card credential-item reveal">
+            <div class="bento-card-head">
+              <span class="bento-icon moss-tint" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="8" r="6" />
+                  <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11" />
+                </svg>
+              </span>
+              <span class="mono-badge accent">BNSP · 2026</span>
+            </div>
+            <h3>Associate Data Analyst Certification</h3>
+            <p class="credential-issuer">Badan Nasional Sertifikasi Profesi (BNSP)</p>
+            <p>
+              National competency certification validating proficiency in
+              structured data analysis, data processing, and operational
+              reporting.
+            </p>
+          </article>
+
+          <!-- Card 2: IBM Granite -->
+          <article class="bento-card credential-item reveal">
+            <div class="bento-card-head">
+              <span class="bento-icon moss-tint" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path
+                    d="M12 2a4 4 0 0 0-4 4v1H6a2 2 0 0 0-2 2v3a2 2 0 0 0 2 2h1v3a3 3 0 0 0 3 3h4a3 3 0 0 0 3-3v-3h1a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2V6a4 4 0 0 0-4-4Z" />
+                </svg>
+              </span>
+              <span class="mono-badge">IBM SkillsBuild · 2025</span>
+            </div>
+            <h3>Data Classification and Summarization Using IBM Granite</h3>
+            <p class="credential-issuer">Specialized AI &amp; Data Training</p>
+            <p>
+              Completed specialized training in AI-driven data classification
+              and automated summarization methodologies using IBM Granite models.
+            </p>
+          </article>
+
+          <!-- Card 3: Academic Publication -->
+          <article class="bento-card credential-item research-card reveal">
+            <div class="bento-card-head">
+              <span class="bento-icon caramel-tint" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20" />
+                </svg>
+              </span>
+              <span class="mono-badge">Jurnal Pendidikan Tambusai · July 2024</span>
+            </div>
+            <h3>
+              Penggunaan Sistem Pembayaran Digital Berbasis QRIS terhadap
+              Pelaku UMKM
+            </h3>
+            <p class="credential-issuer">Academic Research Publication</p>
+            <p>
+              Co-authored qualitative field research evaluating QRIS digital
+              payment adoption and infrastructure challenges among MSME actors
+              in Bandung.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+           Contact Section (Deep Terrarium Moss Closing Card)
+           ================================================================ -->
+    <section id="contact" class="section-block contact-section">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="contact-grid">
+            <!-- Left Column: Direct Channels & One-Click Copy -->
+            <div class="contact-info">
+              <span class="contact-kicker">05 / Let's Work Together</span>
+              <h2 class="contact-title">
+                Ready to turn operational complexity into reliable software.
+              </h2>
+              <p class="contact-lead">
+                Open to Full-Stack Developer, Backend Engineer, and System Analyst
+                opportunities in Bandung, remote, or hybrid teams.
+              </p>
+
+              <!-- One-Click Copy Email Button -->
+              <div class="copy-email-block">
+                <span class="copy-label">Direct Email</span>
+                <button type="button" id="copy-email-btn" class="copy-email-btn" data-email="farisazhar838@gmail.com"
+                  aria-label="Copy email address farisazhar838@gmail.com">
+                  <span class="copy-email-text">farisazhar838@gmail.com</span>
+                  <span class="copy-icon-badge" aria-hidden="true">
+                    <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                      stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
+                      <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+                    </svg>
+                    <span>Copy</span>
+                  </span>
+                </button>
+              </div>
+
+              <!-- Social Links -->
+              <div class="social-links-row">
+                <a href="https://github.com/farisazhar18" target="_blank" rel="noopener noreferrer" class="social-pill">
+                  <svg class="icon-xs" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path
+                      d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
+                  </svg>
+                  <span>GitHub</span>
+                </a>
+                <a href="https://linkedin.com/in/mfarisazhr" target="_blank" rel="noopener noreferrer"
+                  class="social-pill">
+                  <svg class="icon-xs" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path
+                      d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z" />
+                  </svg>
+                  <span>LinkedIn</span>
+                </a>
+                <a href="https://api.whatsapp.com/send?phone=6282111769397" target="_blank" rel="noopener noreferrer"
+                  class="social-pill">
+                  <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path
+                      d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+                  </svg>
+                  <span>WhatsApp</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Right Column: Side-by-Side AJAX Contact Form -->
+            <div class="contact-form-wrap">
+              <form id="contact-form" class="editorial-form" action="https://formsubmit.co/ajax/farisazhar838@gmail.com"
+                method="POST">
+                <input type="hidden" name="_captcha" value="false" />
+                <input type="hidden" name="_subject" value="New Inquiry from Portfolio - Faris Azhar" />
+                <input type="hidden" name="_template" value="table" />
+
+                <div class="form-row">
+                  <div class="field-group">
+                    <label for="contact-name">Your Name</label>
+                    <input id="contact-name" type="text" name="name" placeholder="Faris / Recruiter Name" required />
+                  </div>
+                  <div class="field-group">
+                    <label for="contact-email">Email Address</label>
+                    <input id="contact-email" type="email" name="email" placeholder="you@company.com" required />
+                  </div>
+                </div>
+
+                <div class="field-group">
+                  <label for="contact-subject">Subject</label>
+                  <input id="contact-subject" type="text" name="subject"
+                    placeholder="Full-Stack Opportunity / Project Inquiry" required />
+                </div>
+
+                <div class="field-group">
+                  <label for="contact-message">Message</label>
+                  <textarea id="contact-message" name="message" rows="4"
+                    placeholder="Share details about your role, timeline, or project..." required></textarea>
+                </div>
+
+                <button type="submit" id="contact-submit-btn" class="btn-submit">
+                  <span>Send Message</span>
+                  <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="22" y1="2" x2="11" y2="13" />
+                    <polygon points="22 2 15 22 11 13 2 9 22 2" />
+                  </svg>
+                </button>
+
+                <div id="form-status" class="form-status" role="status" aria-live="polite" hidden></div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Muhammad Faris Azhar · Bandung, Indonesia</p>
+      <p class="footer-note">Built with semantic HTML5, CSS3 &amp; Vanilla JS</p>
+    </div>
+  </footer>
+
+  <!-- ================================================================
+         Full-Screen Lightbox Modal
+         ================================================================ -->
+  <div id="lightbox-modal" class="lightbox-modal" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption"
+    hidden>
+    <div class="lightbox-backdrop" data-lightbox-close></div>
+    <div class="lightbox-shell">
+      <div class="lightbox-toolbar">
+        <span id="lightbox-counter" class="lightbox-counter">1 / 3</span>
+        <div class="lightbox-controls">
+          <button type="button" id="lightbox-zoom-out" class="lb-ctrl-btn" aria-label="Zoom out" title="Zoom out">
+            <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8" />
+              <line x1="21" y1="21" x2="16.65" y2="16.65" />
+              <line x1="8" y1="11" x2="14" y2="11" />
+            </svg>
+          </button>
+          <button type="button" id="lightbox-zoom-in" class="lb-ctrl-btn" aria-label="Zoom in" title="Zoom in">
+            <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8" />
+              <line x1="21" y1="21" x2="16.65" y2="16.65" />
+              <line x1="11" y1="8" x2="11" y2="14" />
+              <line x1="8" y1="11" x2="14" y2="11" />
+            </svg>
+          </button>
+          <button type="button" id="lightbox-close" class="lb-ctrl-btn lb-close" data-lightbox-close
+            aria-label="Close lightbox" title="Close (Esc)">
+            <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="18" y1="6" x2="6" y2="18" />
+              <line x1="6" y1="6" x2="18" y2="18" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="lightbox-stage">
+        <button type="button" id="lightbox-prev" class="lb-nav-btn prev" aria-label="Previous image">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="15 18 9 12 15 6" />
+          </svg>
+        </button>
+
+        <div class="lightbox-image-frame">
+          <img id="lightbox-img" src="" alt="" />
+        </div>
+
+        <button type="button" id="lightbox-next" class="lb-nav-btn next" aria-label="Next image">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="9 18 15 12 9 6" />
+          </svg>
+        </button>
+      </div>
+
+      <p id="lightbox-caption" class="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <!-- ================================================================
+         Right-Side Slide-Over Case Study Drawer
+         ================================================================ -->
+  <div id="case-study-drawer" class="drawer-overlay" role="dialog" aria-modal="true" aria-labelledby="drawer-title"
+    hidden>
+    <div class="drawer-backdrop" data-drawer-close></div>
+    <aside class="drawer-panel">
+      <div class="drawer-header">
+        <span id="drawer-period" class="mono-date"></span>
+        <button type="button" id="drawer-close-btn" class="drawer-close-btn" data-drawer-close
+          aria-label="Close case study drawer">
+          <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="drawer-body">
+        <h2 id="drawer-title" class="drawer-title"></h2>
+        <div id="drawer-tags" class="tag-list"></div>
+
+        <div class="drawer-section">
+          <h3>Problem Statement</h3>
+          <p id="drawer-problem"></p>
+        </div>
+
+        <div class="drawer-section">
+          <h3>System Architecture &amp; Role</h3>
+          <p id="drawer-architecture"></p>
+        </div>
+
+        <div class="drawer-section">
+          <h3>Key Features</h3>
+          <ul id="drawer-features" class="drawer-features-list"></ul>
+        </div>
+      </div>
+
+      <div class="drawer-footer">
+        <a id="drawer-github-link" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-full">
+          <svg class="icon-sm" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path
+              d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
+          </svg>
+          <span>View GitHub Repository</span>
+        </a>
+        <button type="button" id="drawer-github-disabled" class="btn btn-outline btn-full btn-repo-disabled" disabled
+          aria-disabled="true" hidden>
+          <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="11" width="18" height="11" rx="2" />
+            <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+          </svg>
+          <span>Private / Local Repository</span>
+        </button>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden>
+    <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+      stroke-linejoin="round" aria-hidden="true">
+      <polyline points="20 6 9 17 4 12" />
+    </svg>
+    <span id="toast-message">Email copied to clipboard!</span>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+
+</html>
